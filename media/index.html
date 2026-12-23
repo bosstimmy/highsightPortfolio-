@@ -3,686 +3,258 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HighSight Studio — Oyewole Timileyin Timothy | Photographer &amp; Picture Editor</title>
-  <meta name="description" content="HighSight Studio by Oyewole Timileyin Timothy — Over 8 years of experience in photography, media production, and delivering high-quality visual content." />
+  <title>Highsight Studio — Timilehin Timothy | Photography &amp; Videography</title>
+  <meta name="description" content="Highsight Studio by Oyewole Timileyin Timothy — photography and videography from Lagos, Nigeria. Portraits, events, editorial, weddings, and film." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ===================== PRELOADER ===================== -->
-  <div id="preloader">
-    <div class="preloader-logo">HighSight Studio</div>
-  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="wordmark" href="#hero">HIGHSIGHT STUDIO</a>
 
-  <!-- ===================== TOP ANNOUNCEMENT BANNER ===================== -->
-  <div style="background: rgba(14, 165, 233, 0.12); border-bottom: 1px solid rgba(14, 165, 233, 0.25); color: #bae6fd; text-align: center; padding: 8px 16px; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; gap: 8px; z-index: 100; position: relative;">
-    <span>Looking for Web &amp; Software Development?</span>
-    <a href="../" style="color: #38bdf8; font-weight: 700; text-decoration: underline;">Visit Highsight Concept &rarr;</a>
-  </div>
+      <nav class="pill-nav" id="pillNav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a class="dev-link" href="../">Dev Site ↗</a>
+      </nav>
 
-  <!-- ===================== NAVIGATION ===================== -->
-  <nav class="navbar" id="navbar">
-    <div class="container">
-      <a href="#" class="nav-logo"><span>HighSight</span> Studio</a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Resume</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#collaborators">Collaborators</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="../" style="color:#38bdf8;font-weight:600;">💻 Developer Site &rarr;</a></li>
-      </ul>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
+      <a class="btn btn-cta header-cta" href="#contact">Start a Project ↗</a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <span></span><span></span>
       </button>
     </div>
-  </nav>
 
-  <!-- ===================== HERO ===================== -->
-  <section class="hero" id="hero">
-    <div class="container">
-      <div class="hero-content">
-        <h1 class="hero-title">
-          Crafting Stories<br/>Through the <span class="highlight">Lens</span>
-        </h1>
-        <p class="hero-description">
-          I'm <strong>Oyewole Timileyin Timothy</strong>, the creative force behind HighSight Studio.
-          A versatile professional with over 8 years of experience delivering high-quality photography,
-          video production, and visual content.
-        </p>
-        <div class="hero-cta">
-          <a href="#portfolio" class="btn btn-primary">View My Work</a>
-          <a href="#contact" class="btn btn-outline">Let's Talk</a>
-        </div>
-      </div>
-
-      <div class="hero-image-wrapper">
-        <div class="hero-image-frame">
-          <!-- REPLACE: Swap profile.jpg with your actual headshot -->
-          <img src="profile.jpg" alt="Timileyin Uyewoli — HighSight Studio" />
-        </div>
-        <div class="hero-badge badge-top">
-          <span class="badge-icon">📸</span> Photographer & Editor
-        </div>
-        <div class="hero-badge badge-bottom">
-          <span class="badge-icon">⭐</span> 8+ Years Experience
-        </div>
-      </div>
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a href="../">Dev Site ↗</a>
+      <a class="btn btn-cta" href="#contact">Start a Project ↗</a>
     </div>
-  </section>
+  </header>
 
-  <!-- ===================== STATS BAR ===================== -->
-  <section class="stats-bar reveal">
-    <div class="container">
-      <div class="stat-item">
-        <div class="stat-number">8+</div>
-        <div class="stat-label">Years of Experience</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-number">100+</div>
-        <div class="stat-label">Satisfied Clients</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-number">6+</div>
-        <div class="stat-label">Live Web Platforms</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-number">3+</div>
-        <div class="stat-label">Core Creative Tools</div>
-      </div>
-    </div>
-  </section>
+  <main id="main">
+    <section class="hero" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <p class="hero-kicker">Hi, I am</p>
+      <h1 class="hero-name" aria-label="Timilehin">TIMILEHIN</h1>
+      <img
+        class="hero-portrait"
+        src="timilehin.png"
+        alt="Timilehin Timothy of Highsight Studio"
+        width="1086"
+        height="1448"
+      />
 
-  <!-- ===================== ABOUT ===================== -->
-  <section class="about" id="about">
-    <div class="container">
-      <div class="about-image-col reveal">
-        <div class="about-image-main">
-          <!-- REPLACE: You can use a different image here or keep same -->
-          <img src="about.jpeg" alt="Timileyin Uyewoli at work" />
-        </div>
-        <div class="about-accent-box">
-          <div class="accent-number">8+</div>
-          <div class="accent-text">Years Experience</div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Photography &amp; Videography</p>
+        <p class="hero-headline">Stories held<br />in light and motion</p>
+        <div class="hero-actions">
+          <a class="btn btn-cta" href="#contact">Start a Project ↗</a>
+          <a class="text-link" href="#work">View My Work ↘</a>
         </div>
       </div>
 
-      <div class="about-content reveal">
-        <span class="section-label">About Me</span>
-        <h2 class="section-title">Creative & Versatile<br/>Professional</h2>
-        <p>
-          I am a creative and versatile professional with over 8 years of experience in 
-          photography, media production, customer service, and agribusiness support. 
-          I am highly skilled at managing clients, delivering high-quality visual content, 
-          and providing exceptional service in fast-paced industries.
-        </p>
-        <p>
-          I hold a B.Sc. in Statistics from the Federal University of Agriculture, Abeokuta.
-          My diverse background — from editing high-quality photos and short films, 
-          to customer-facing roles where I completed over 3,000 successful rides as a driver 
-          — has taught me multitasking, problem-solving, and adapting to diverse environments.
-        </p>
-        <p>
-          Currently, as a Freelance Photographer and Picture Editor, I have provided 
-          photography and editing services for weddings, corporate events, and fashion brands 
-          with over 100 satisfied clients.
-        </p>
+      <aside class="proof-card">
+        <div class="proof-avatars" aria-hidden="true">
+          <img src="profile.jpg" alt="" />
+          <img src="about.jpeg" alt="" />
+          <span>8+</span>
+        </div>
+        <p class="proof-line"><strong>8+ Years Experience</strong></p>
+        <p class="proof-line muted">100+ Satisfied Clients</p>
+        <div class="proof-pills">
+          <span>Photography</span>
+          <span>Videography</span>
+        </div>
+      </aside>
+    </section>
 
-        <div class="tools-grid">
-          <div class="tool-tag"><span class="tool-dot"></span> Adobe Photoshop</div>
-          <div class="tool-tag"><span class="tool-dot"></span> Lightroom</div>
-          <div class="tool-tag"><span class="tool-dot"></span> Premiere Pro</div>
-          <div class="tool-tag"><span class="tool-dot"></span> Client Management</div>
-          <div class="tool-tag"><span class="tool-dot"></span> Problem-Solving</div>
-          <div class="tool-tag"><span class="tool-dot"></span> MS Office</div>
+    <section class="marquee" aria-label="Studio highlights">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>8+ YEARS EXPERIENCE</span><i>✦</i>
+          <span>100+ SATISFIED CLIENTS</span><i>✦</i>
+          <span>PHOTOGRAPHY &amp; VIDEOGRAPHY</span><i>✦</i>
+          <span>LAGOS, NIGERIA</span><i>✦</i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>8+ YEARS EXPERIENCE</span><i>✦</i>
+          <span>100+ SATISFIED CLIENTS</span><i>✦</i>
+          <span>PHOTOGRAPHY &amp; VIDEOGRAPHY</span><i>✦</i>
+          <span>LAGOS, NIGERIA</span><i>✦</i>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-
-  <!-- ===================== EXPERIENCE (CV) ===================== -->
-  <section class="experience" id="experience" style="padding: 5rem 0; background-color: var(--bg-alt);">
-    <div class="container">
-      <div class="reveal" style="text-align:center; margin-bottom: 3rem;">
-        <span class="section-label">My Resume</span>
-        <h2 class="section-title">Professional Experience</h2>
-      </div>
-      <div class="timeline reveal" style="display: flex; flex-direction: column; gap: 2rem; max-width: 800px; margin: 0 auto;">
-        
-        <div class="timeline-item" style="background: rgba(255,255,255,0.05); padding: 2rem; border-radius: 12px; border-left: 4px solid var(--primary-color);">
-          <h3 style="margin-top: 0; color: #fff;">Freelance Photographer & Picture Editor</h3>
-          <h4 style="color: var(--primary-color); font-weight: 500; margin-bottom: 1rem;">Present</h4>
-          <ul style="color: #ccc; padding-left: 1.5rem; line-height: 1.6;">
-            <li>Provided photography and editing services for weddings, corporate events, and fashion brands with 100+ satisfied clients.</li>
-            <li>Edited high-quality photos and short films using Adobe Photoshop, Lightroom, and Premiere Pro.</li>
-            <li>Official Photographer for Sound City School Tour at Ahmadu Bello University.</li>
-            <li>Collaborated with Valisimo Fashion School and other creative brands to deliver visual content.</li>
-            <li>Produced a personal short film and supported masterclasses in photography/videography.</li>
-          </ul>
+    <section class="about" id="about">
+      <div class="about-layout">
+        <p class="about-label"><span class="eyebrow-dot"></span> About Me</p>
+        <div class="about-copy">
+          <h2 class="display-title">
+            Hey there, I’m Timilehin — a photographer and videographer with over 8 years of experience.
+            I shoot portraits, events, editorial, and weddings, and I produce short films with a careful eye for light, pace, and finish.
+          </h2>
+          <p class="about-body">
+            I am Oyewole Timileyin Timothy, the creative behind Highsight Studio. I hold a B.Sc. in Statistics from the Federal University of Agriculture, Abeokuta, and I currently work as a freelance photographer and picture editor. I have delivered photography and editing for weddings, corporate events, and fashion brands, with over 100 satisfied clients.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-cta" href="#contact">Start a Project ↗</a>
+            <a class="text-link" href="#work">View My Work ↘</a>
+          </div>
         </div>
-
-        <div class="timeline-item" style="background: rgba(255,255,255,0.05); padding: 2rem; border-radius: 12px; border-left: 4px solid var(--primary-color);">
-          <h3 style="margin-top: 0; color: #fff;">Full Stack Developer &amp; Product Creator</h3>
-          <h4 style="color: var(--primary-color); font-weight: 500; margin-bottom: 1rem;">Highsight Concept &amp; Client Projects</h4>
-          <ul style="color: #ccc; padding-left: 1.5rem; line-height: 1.6;">
-            <li>Built and deployed live web platforms including <a href="https://invoice4pro.com" target="_blank" rel="noopener" style="color:var(--primary-color);font-weight:600;text-decoration:underline;">Invoice 4pro</a>, <a href="https://syncattendance.online" target="_blank" rel="noopener" style="color:var(--primary-color);font-weight:600;text-decoration:underline;">SyncAttendance</a>, and <a href="https://schoolmanagement-one-tau.vercel.app" target="_blank" rel="noopener" style="color:var(--primary-color);font-weight:600;text-decoration:underline;">SchoolManagement</a>.</li>
-            <li>Engineered digital commercial experiences for <a href="https://klaytonelectric.com" target="_blank" rel="noopener" style="color:var(--primary-color);font-weight:600;text-decoration:underline;">Klayton Electric</a>, <a href="https://campally.online" target="_blank" rel="noopener" style="color:var(--primary-color);font-weight:600;text-decoration:underline;">Campally</a>, and <a href="https://jumo.ng" target="_blank" rel="noopener" style="color:var(--primary-color);font-weight:600;text-decoration:underline;">Jumo Fashion</a>.</li>
-            <li>Architected scalable frontends with Next.js, React, Tailwind CSS, and robust backend/cloud integrations.</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item" style="background: rgba(255,255,255,0.05); padding: 2rem; border-radius: 12px; border-left: 4px solid var(--primary-color);">
-          <h3 style="margin-top: 0; color: #fff;">Media Assistant</h3>
-          <h4 style="color: var(--primary-color); font-weight: 500; margin-bottom: 1rem;">HIMAX Media / Videography</h4>
-          <ul style="color: #ccc; padding-left: 1.5rem; line-height: 1.6;">
-            <li>Supported video production and editing projects for clients.</li>
-            <li>Assisted in photography workshops and training sessions.</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item" style="background: rgba(255,255,255,0.05); padding: 2rem; border-radius: 12px; border-left: 4px solid var(--primary-color);">
-          <h3 style="margin-top: 0; color: #fff;">Agricultural Support Staff (Intern)</h3>
-          <h4 style="color: var(--primary-color); font-weight: 500; margin-bottom: 1rem;">Federal University of Agriculture, Abeokuta</h4>
-          <ul style="color: #ccc; padding-left: 1.5rem; line-height: 1.6;">
-            <li>Assisted in crop production, soil preparation, and livestock management as part of academic training.</li>
-            <li>Gained practical knowledge of agriculture, agribusiness operations, and farm management systems.</li>
-          </ul>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ===================== EXPERIENCE (CV) ===================== -->
-  <section class="experience" id="experience" style="padding: 5rem 0; background-color: var(--bg-alt);">
-    <div class="container">
-      <div class="reveal" style="text-align:center; margin-bottom: 3rem;">
-        <span class="section-label">My Resume</span>
-        <h2 class="section-title">Professional Experience</h2>
-      </div>
-      <div class="timeline reveal" style="display: flex; flex-direction: column; gap: 2rem; max-width: 800px; margin: 0 auto;">
-        
-        <div class="timeline-item" style="background: rgba(255,255,255,0.05); padding: 2rem; border-radius: 12px; border-left: 4px solid var(--primary-color);">
-          <h3 style="margin-top: 0; color: #fff;">Freelance Photographer & Picture Editor</h3>
-          <h4 style="color: var(--primary-color); font-weight: 500; margin-bottom: 1rem;">Present</h4>
-          <ul style="color: #ccc; padding-left: 1.5rem; line-height: 1.6;">
-            <li>Provided photography and editing services for weddings, corporate events, and fashion brands with 100+ satisfied clients.</li>
-            <li>Edited high-quality photos and short films using Adobe Photoshop, Lightroom, and Premiere Pro.</li>
-            <li>Official Photographer for Sound City School Tour at Ahmadu Bello University.</li>
-            <li>Collaborated with Valisimo Fashion School and other creative brands to deliver visual content.</li>
-            <li>Produced a personal short film and supported masterclasses in photography/videography.</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item" style="background: rgba(255,255,255,0.05); padding: 2rem; border-radius: 12px; border-left: 4px solid var(--primary-color);">
-          <h3 style="margin-top: 0; color: #fff;">Full Stack Developer &amp; Product Creator</h3>
-          <h4 style="color: var(--primary-color); font-weight: 500; margin-bottom: 1rem;">Highsight Concept &amp; Client Projects</h4>
-          <ul style="color: #ccc; padding-left: 1.5rem; line-height: 1.6;">
-            <li>Built and deployed live web platforms including <a href="https://invoice4pro.com" target="_blank" rel="noopener" style="color:var(--primary-color);font-weight:600;text-decoration:underline;">Invoice 4pro</a>, <a href="https://syncattendance.online" target="_blank" rel="noopener" style="color:var(--primary-color);font-weight:600;text-decoration:underline;">SyncAttendance</a>, and <a href="https://schoolmanagement-one-tau.vercel.app" target="_blank" rel="noopener" style="color:var(--primary-color);font-weight:600;text-decoration:underline;">SchoolManagement</a>.</li>
-            <li>Engineered digital commercial experiences for <a href="https://klaytonelectric.com" target="_blank" rel="noopener" style="color:var(--primary-color);font-weight:600;text-decoration:underline;">Klayton Electric</a>, <a href="https://campally.online" target="_blank" rel="noopener" style="color:var(--primary-color);font-weight:600;text-decoration:underline;">Campally</a>, and <a href="https://jumo.ng" target="_blank" rel="noopener" style="color:var(--primary-color);font-weight:600;text-decoration:underline;">Jumo Fashion</a>.</li>
-            <li>Architected scalable frontends with Next.js, React, Tailwind CSS, and robust backend/cloud integrations.</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item" style="background: rgba(255,255,255,0.05); padding: 2rem; border-radius: 12px; border-left: 4px solid var(--primary-color);">
-          <h3 style="margin-top: 0; color: #fff;">Media Assistant</h3>
-          <h4 style="color: var(--primary-color); font-weight: 500; margin-bottom: 1rem;">HIMAX Media / Videography</h4>
-          <ul style="color: #ccc; padding-left: 1.5rem; line-height: 1.6;">
-            <li>Supported video production and editing projects for clients.</li>
-            <li>Assisted in photography workshops and training sessions.</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item" style="background: rgba(255,255,255,0.05); padding: 2rem; border-radius: 12px; border-left: 4px solid var(--primary-color);">
-          <h3 style="margin-top: 0; color: #fff;">Agricultural Support Staff (Intern)</h3>
-          <h4 style="color: var(--primary-color); font-weight: 500; margin-bottom: 1rem;">Federal University of Agriculture, Abeokuta</h4>
-          <ul style="color: #ccc; padding-left: 1.5rem; line-height: 1.6;">
-            <li>Assisted in crop production, soil preparation, and livestock management as part of academic training.</li>
-            <li>Gained practical knowledge of agriculture, agribusiness operations, and farm management systems.</li>
-          </ul>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== SERVICES ===================== -->
-  <section class="services" id="services">
-    <div class="container">
-      <div class="reveal" style="text-align:center;">
-        <span class="section-label">What I Do</span>
-        <h2 class="section-title">Services</h2>
-        <p class="section-subtitle" style="margin-inline:auto;">
-          From concept to final cut — I deliver end-to-end visual production
-          that tells your story with impact.
-        </p>
       </div>
 
+      <div class="tools-row" aria-label="Creative tools">
+        <span>Adobe Photoshop</span>
+        <span>Lightroom</span>
+        <span>Premiere Pro</span>
+        <span>DaVinci Resolve</span>
+      </div>
+    </section>
+
+    <section class="credits" id="credits" aria-label="Creative credits">
+      <div class="credits-row">
+        <span>Sound City School Tour</span>
+        <span>Valisimo Fashion School</span>
+        <span>HIMAX Media</span>
+        <span>Highsight Concept</span>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="work-head">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Selected Work</p>
+        <h2 class="section-display">Photography &amp; Videography</h2>
+        <p class="section-lead">A dual showcase of stills and studio reels. Filter the grid, open a photograph, or play a film.</p>
+        <div class="filter-row" role="tablist" aria-label="Filter selected work">
+          <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" type="button" data-filter="photography" role="tab" aria-selected="false">Photography</button>
+          <button class="filter-btn" type="button" data-filter="videography" role="tab" aria-selected="false">Videography</button>
+        </div>
+      </div>
+
+      <div class="work-grid" id="workGrid"></div>
+
+      <div class="work-more">
+        <button class="btn btn-ghost" id="showMoreVideos" type="button" hidden>Show More Videos</button>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="section-intro">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Services</p>
+        <h2 class="section-display">Photography and film, from first frame to final grade</h2>
+      </div>
       <div class="services-grid">
-        <div class="service-card reveal">
-          <div class="service-icon">🎥</div>
-          <h3>Video Production</h3>
-          <p>Full-scale video production from pre-production planning to on-set direction and post-production delivery.</p>
-        </div>
-        <div class="service-card reveal">
-          <div class="service-icon">✂️</div>
-          <h3>Video Editing</h3>
-          <p>Expert editing in Premiere Pro, DaVinci Resolve, and more — crafting seamless narratives with precision cuts and color grading.</p>
-        </div>
-        <div class="service-card reveal">
-          <div class="service-icon">📸</div>
+        <article class="service-card">
+          <p class="service-index">01</p>
           <h3>Photography</h3>
-          <p>Portrait, editorial, and event photography with a cinematic touch that captures the essence of every moment.</p>
-        </div>
-        <div class="service-card reveal">
-          <div class="service-icon">🎨</div>
+          <p>Portrait, editorial, event, and wedding photography with a cinematic finish.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-index">02</p>
+          <h3>Videography</h3>
+          <p>Full video production from planning and on-set direction through delivery.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-index">03</p>
+          <h3>Video Editing</h3>
+          <p>Cuts, pacing, and assembly in Premiere Pro for short films, events, and brand stories.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-index">04</p>
           <h3>Color Grading</h3>
-          <p>Cinematic color grading that sets mood, tone, and visual consistency across your entire project.</p>
-        </div>
-        <div class="service-card reveal">
-          <div class="service-icon">🎯</div>
+          <p>Mood, tone, and visual consistency across stills and motion, including DaVinci Resolve.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-index">05</p>
+          <h3>Picture Editing</h3>
+          <p>Retouching and finishing in Adobe Photoshop and Lightroom for print and digital use.</p>
+        </article>
+        <article class="service-card">
+          <p class="service-index">06</p>
           <h3>Creative Direction</h3>
-          <p>Visual concept development and art direction that aligns your brand vision with compelling storytelling.</p>
-        </div>
-        <div class="service-card reveal">
-          <div class="service-icon">🎵</div>
-          <h3>Music Videos</h3>
-          <p>High-energy, visually stunning music video production — from treatment to final delivery.</p>
-        </div>
+          <p>Visual concept and art direction that keeps a shoot aligned with the story you want told.</p>
+        </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===================== PORTFOLIO / VIDEO SHOWCASE ===================== -->
-  <section class="portfolio" id="portfolio">
-    <div class="container">
-      <div class="portfolio-header reveal">
-        <span class="section-label">My Work</span>
-        <h2 class="section-title">Video Portfolio</h2>
-        <p class="section-subtitle">
-          A curated collection of projects that showcase my range — from
-          cinematic narratives to dynamic brand content.
-        </p>
+    <section class="experience" id="experience">
+      <div class="section-intro">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Experience</p>
+        <h2 class="section-display">Creative work, kept concise</h2>
       </div>
-
-      <div class="video-grid">
-
-        <!-- VIDEO 1 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/10VboNT-iRyQRGLh20heLJSdz5R4mtp5O/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
+      <div class="experience-list">
+        <article class="experience-item">
+          <div>
+            <h3>Freelance Photographer &amp; Picture Editor</h3>
+            <p class="experience-meta">Highsight Studio · Present</p>
           </div>
-        </div>
-
-        <!-- VIDEO 2 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1Z9eStX1NYUPDYEhaG2cutdyVM0TduAfc/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
+          <p>Photography and editing for weddings, corporate events, and fashion brands, with 100+ satisfied clients. Official photographer for the Sound City School Tour at Ahmadu Bello University, and visual collaborator with Valisimo Fashion School.</p>
+        </article>
+        <article class="experience-item">
+          <div>
+            <h3>Media Assistant</h3>
+            <p class="experience-meta">HIMAX Media · Videography</p>
           </div>
-        </div>
-
-        <!-- VIDEO 3 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1V4iGQ11a_5zhA602yKoiRPvplyo6Kdtm/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
+          <p>Supported video production and editing for clients, and assisted photography workshops and training sessions.</p>
+        </article>
+        <article class="experience-item">
+          <div>
+            <h3>Agricultural Support Staff (Intern)</h3>
+            <p class="experience-meta">Federal University of Agriculture, Abeokuta</p>
           </div>
-        </div>
-
-        <!-- VIDEO 4 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1vf76Fnx_dd8ljcBBN3juSwubl6wdwYp4/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 5 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1pT-9D0Cv_cCXrHH6ZFx04aeoQRonOPCS/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 6 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1sba-IOuzrWh0nYHegga_SF856uCKctcG/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 7 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1m5NhT9hSWuOjV6qRkcOHrACiZpDdxuqc/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 8 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/16Ih9mZqZ-gW_-lBmteYEgLA0JFH3-sXb/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 9 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1G9fMms0QREXYkfUZA5L9NqIOCumoxRvy/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 10 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1TMaeyyXhrJIyscRnbpRieZCdYZYM0Qyd/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 11 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/18TAKZROznqeSPyYV8aOxQ86Tb49KY3EJ/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 12 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1bYqMuHxJjgvzCUA3VLMXivG54At19MrY/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 13 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1rjnybbXnnnDT17kx8QYyiV7vVhsuDKuq/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 14 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1mQB_mTanhI9o1FiftosMWHR2xqvlVHgG/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 15 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1hXqeljtXR5p7dAcJQCbLga93RR-dxhwm/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 16 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1FKUWK9QwtdTWfZ41Wn7Kiijwa7XZHzer/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 17 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1hJLqV86rsnOJVdmRIizX6W4EZyCjiqej/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 18 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1E24t7NGCRH9OgYix8uPfmw1-J1YrdiIB/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 19 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1pboOwVjqmTMlFbMuqHNOHAXBnZPMizF1/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 20 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1VZ2bO4LnV4NqS5ytrFsYURj4g9TmliEu/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
-        <!-- VIDEO 21 -->
-        <div class="video-card reveal">
-          <div class="video-wrapper">
-            <iframe src="https://drive.google.com/file/d/1L5lWX-vg6-PlLpMzK7570Ae1l3a9mG2U/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
-          </div>
-        </div>
-
+          <p>Academic training in crop production, soil preparation, and livestock management, alongside a B.Sc. in Statistics.</p>
+        </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===================== COLLABORATORS ===================== -->
-  <section class="collaborators" id="collaborators">
-    <div class="container">
-      <div class="reveal">
-        <span class="section-label">Collaborators</span>
-        <h2 class="section-title">People I've Worked With</h2>
-        <p class="section-subtitle" style="margin-inline:auto;">
-          I've had the privilege of creating visual stories alongside some of
-          the most talented creatives and personalities in the industry.
-        </p>
-      </div>
-
-      <div class="collab-grid reveal">
-        <a href="https://invoice4pro.com" target="_blank" rel="noopener" class="collab-item" style="text-decoration:none;display:block;">
-          Invoice 4pro
-          <span class="collab-role">Fintech SaaS Platform ↗</span>
-        </a>
-        <a href="https://klaytonelectric.com" target="_blank" rel="noopener" class="collab-item" style="text-decoration:none;display:block;">
-          Klayton Electric
-          <span class="collab-role">Solar &amp; Engineering ↗</span>
-        </a>
-        <a href="https://syncattendance.online" target="_blank" rel="noopener" class="collab-item" style="text-decoration:none;display:block;">
-          SyncAttendance
-          <span class="collab-role">Real-Time Tracker ↗</span>
-        </a>
-        <a href="https://campally.online" target="_blank" rel="noopener" class="collab-item" style="text-decoration:none;display:block;">
-          Campally
-          <span class="collab-role">Campus Marketplace ↗</span>
-        </a>
-        <a href="https://jumo.ng" target="_blank" rel="noopener" class="collab-item" style="text-decoration:none;display:block;">
-          Jumo Fashion
-          <span class="collab-role">Luxury E-Commerce ↗</span>
-        </a>
-        <a href="https://schoolmanagement-one-tau.vercel.app" target="_blank" rel="noopener" class="collab-item" style="text-decoration:none;display:block;">
-          SchoolManagement
-          <span class="collab-role">Academic ERP Suite ↗</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== CONTACT ===================== -->
-  <section class="contact" id="contact">
-    <div class="container">
-      <div class="reveal">
-        <span class="section-label">Get in Touch</span>
-        <h2 class="section-title">Let's Create Together</h2>
-        <p class="section-subtitle" style="margin-inline:auto;">
-          Got a project in mind? Let's bring your vision to life.
-          Reach out and let's start a conversation.
-        </p>
-      </div>
-
-      <div class="contact-card reveal">
+    <section class="contact" id="contact">
+      <div class="contact-panel">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Contact</p>
+        <h2 class="section-display">Start a project with Highsight Studio</h2>
+        <p class="section-lead">Tell me about the shoot, the film, or the story you want held on camera.</p>
         <div class="contact-links">
-          <a href="mailto:info@highsightstudio.me" class="contact-link">
-            <span class="link-icon">✉️</span> info@highsightstudio.me
-          </a>
-          <a href="tel:+2347038667100" class="contact-link">
-            <span class="link-icon">📱</span> +2347038667100
-          </a>
-          <!-- REPLACE: Update with your actual Instagram -->
-          <a href="https://instagram.com/highsight_studio" target="_blank" rel="noopener" class="contact-link">
-            <span class="link-icon">📷</span> @highsight_studio
-          </a>
-          <!-- REPLACE: Update with your actual YouTube channel -->
-          <a href="https://youtube.com/@highsightstudio" target="_blank" rel="noopener" class="contact-link">
-            <span class="link-icon">🎬</span> YouTube Channel
-          </a>
+          <a href="mailto:info@highsightstudio.me">info@highsightstudio.me</a>
+          <a href="tel:+2347038667100">+2347038667100</a>
+          <a href="https://instagram.com/highsight_studio" target="_blank" rel="noopener noreferrer">@highsight_studio</a>
+          <a href="https://youtube.com/@highsightstudio" target="_blank" rel="noopener noreferrer">youtube.com/@highsightstudio</a>
         </div>
+        <a class="btn btn-cta" href="mailto:info@highsightstudio.me">Start a Project ↗</a>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- ===================== FOOTER ===================== -->
-  <footer class="footer">
-    <div class="container" style="display:flex;flex-direction:column;align-items:center;gap:12px;">
-      <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;font-size:0.85rem;">
-        <a href="https://schoolmanagement-one-tau.vercel.app" target="_blank" rel="noopener" style="color:#aaa;text-decoration:none;">SchoolManagement</a>
-        <span style="color:#555;">•</span>
-        <a href="https://invoice4pro.com" target="_blank" rel="noopener" style="color:#aaa;text-decoration:none;">Invoice 4pro</a>
-        <span style="color:#555;">•</span>
-        <a href="https://syncattendance.online" target="_blank" rel="noopener" style="color:#aaa;text-decoration:none;">SyncAttendance</a>
-        <span style="color:#555;">•</span>
-        <a href="https://campally.online" target="_blank" rel="noopener" style="color:#aaa;text-decoration:none;">Campally</a>
-        <span style="color:#555;">•</span>
-        <a href="https://klaytonelectric.com" target="_blank" rel="noopener" style="color:#aaa;text-decoration:none;">Klayton Electric</a>
-        <span style="color:#555;">•</span>
-        <a href="https://jumo.ng" target="_blank" rel="noopener" style="color:#aaa;text-decoration:none;">Jumo</a>
-      </div>
-      <p>&copy; 2026 <span class="footer-brand">HighSight Studio</span>. All rights reserved. | <a href="../" style="color:var(--primary-color);text-decoration:underline;">Developer Portfolio</a></p>
-    </div>
+  <footer class="site-footer">
+    <p>© 2026 Highsight Studio. Photography &amp; Videography.</p>
+    <a href="../">Highsight Concept developer site ↗</a>
   </footer>
 
-  <!-- ===================== JAVASCRIPT ===================== -->
-  <script>
-    /* ------ Preloader ------ */
-    window.addEventListener('load', () => {
-      setTimeout(() => {
-        document.getElementById('preloader').classList.add('hidden');
-      }, 800);
-    });
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photograph">×</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous photograph">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImage" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" />
+      <figcaption>
+        <strong id="lightboxTitle"></strong>
+        <span id="lightboxMeta"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Next photograph">›</button>
+  </div>
 
-    /* ------ Navbar scroll effect ------ */
-    const navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', () => {
-      navbar.classList.toggle('scrolled', window.scrollY > 40);
-    });
-
-    /* ------ Mobile menu toggle ------ */
-    const navToggle = document.getElementById('navToggle');
-    const navLinks = document.getElementById('navLinks');
-    navToggle.addEventListener('click', () => {
-      navLinks.classList.toggle('open');
-    });
-    navLinks.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => navLinks.classList.remove('open'));
-    });
-
-    /* ------ Scroll-reveal fallback (IntersectionObserver) ------ */
-    if (!CSS.supports('(animation-timeline: view()) and (animation-range: entry)')) {
-      const revealEls = document.querySelectorAll('.reveal');
-      revealEls.forEach(el => el.classList.add('reveal-fallback'));
-      const revealObserver = new IntersectionObserver(
-        (entries) => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('visible');
-              revealObserver.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.1 }
-      );
-      revealEls.forEach(el => revealObserver.observe(el));
-    }
-
-    /* ------ YouTube embed engine ------
-       Reads data-youtube="VIDEO_ID" from each .video-card
-       and replaces the placeholder with a lazy-loaded iframe.
-    */
-    function initYouTubeEmbeds() {
-      document.querySelectorAll('.video-card[data-youtube]').forEach(card => {
-        const videoId = card.getAttribute('data-youtube').trim();
-        if (!videoId) return; // keep placeholder if empty
-
-        const wrapper = card.querySelector('.video-wrapper');
-        const placeholder = wrapper.querySelector('.video-placeholder');
-        if (placeholder) placeholder.remove();
-
-        // Create thumbnail with play-on-click (lazy load)
-        const thumb = document.createElement('div');
-        thumb.className = 'video-placeholder';
-        thumb.style.cursor = 'pointer';
-        thumb.style.backgroundImage = `url(https://img.youtube.com/vi/${videoId}/hqdefault.jpg)`;
-        thumb.style.backgroundSize = 'cover';
-        thumb.style.backgroundPosition = 'center';
-        thumb.innerHTML = '<span class="placeholder-icon" style="opacity:0.9;font-size:3rem;color:#fff;text-shadow:0 2px 20px rgba(0,0,0,0.6);">▶</span>';
-
-        thumb.addEventListener('click', () => {
-          const iframe = document.createElement('iframe');
-          iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
-          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-          iframe.allowFullscreen = true;
-          iframe.loading = 'lazy';
-          thumb.remove();
-          wrapper.appendChild(iframe);
-        });
-
-        wrapper.appendChild(thumb);
-      });
-    }
-    initYouTubeEmbeds();
-
-    /* ------ Portfolio filter ------ */
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const videoCards = document.querySelectorAll('.video-card');
-
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-
-        const filter = btn.getAttribute('data-filter');
-        videoCards.forEach(card => {
-          if (filter === 'all' || card.getAttribute('data-category') === filter) {
-            card.style.display = '';
-          } else {
-            card.style.display = 'none';
-          }
-        });
-      });
-    });
-
-    /* ------ Stat counter animation ------ */
-    const statObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const nums = entry.target.querySelectorAll('.stat-number');
-          nums.forEach(num => {
-            const text = num.textContent;
-            const value = parseInt(text);
-            const suffix = text.replace(/[0-9]/g, '');
-            let current = 0;
-            const step = Math.ceil(value / 40);
-            const counter = setInterval(() => {
-              current += step;
-              if (current >= value) {
-                current = value;
-                clearInterval(counter);
-              }
-              num.textContent = current + suffix;
-            }, 30);
-          });
-          statObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.3 });
-
-    const statsSection = document.querySelector('.stats-bar');
-    if (statsSection) statObserver.observe(statsSection);
-  </script>
-
+  <script src="portfolio-data.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
