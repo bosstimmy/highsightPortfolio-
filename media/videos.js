@@ -1,11 +1,14 @@
 /* One line per video. To add or swap one:
    id     the long code in the Google Drive link (share it as "Anyone with the link")
+   yt     use this instead of id for a YouTube video: the code after v= in its link
    img    a still from the video, saved in /img
    role   what you did on it, e.g. "Directed and shot". Leave it empty and nothing shows. */
 const FEATURE = {id:'1hJLqV86rsnOJVdmRIizX6W4EZyCjiqej', title:"Ify's Kitchen with Falz", len:'18:49', img:'falz', role:''};
 
 const FILMS = [
+  {yt:'STYl2Q66L48', title:'OPay at 8, episode 4', kind:"On OPay Nigeria's channel, 2026", len:'20:11', img:'opay-4', role:''},
   {id:'1bYqMuHxJjgvzCUA3VLMXivG54At19MrY', title:'Sweet potato and egg stir-fry', kind:"Ify's Kitchen episode", len:'11:04', img:'stirfry', role:''},
+  {yt:'FbcgfUV6Qrk', title:'OPay at 8, episode 3', kind:"On OPay Nigeria's channel, 2026", len:'19:40', img:'opay-3', role:''},
   {id:'1m5NhT9hSWuOjV6qRkcOHrACiZpDdxuqc', title:'HELP: first aid and CPR', kind:'Explainer with motion graphics', len:'1:27', img:'help', role:''},
   {id:'1V4iGQ11a_5zhA602yKoiRPvplyo6Kdtm', title:'Game night', kind:'Short spot', len:'0:30', img:'game', role:''},
   {id:'10VboNT-iRyQRGLh20heLJSdz5R4mtp5O', title:'ITSkillsCenter', kind:'Training centre film', len:'8:18', img:'its', role:''},

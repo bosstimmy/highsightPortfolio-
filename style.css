@@ -89,8 +89,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 .lead-film .wrap{position:relative;z-index:1;display:grid;gap:20px;padding-block:300px clamp(36px,5vw,64px)}
 .lead-film h1{font-size:clamp(54px,9.6vw,150px);line-height:.96}
 .media .bar a,.media .lead-film{color:#fff}
-.films{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,3vw,40px) clamp(16px,2vw,28px)}
-.films li:nth-child(-n+2){grid-column:span 2}
+.films{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(28px,3vw,40px) clamp(16px,2vw,28px)}
+.films li{grid-column:span 2}
+.films li:nth-child(-n+2){grid-column:span 3}
 .tall{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
 .vid{display:grid;gap:12px;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .vid .pic{position:relative;overflow:hidden;border-radius:6px;background:#1c1512;aspect-ratio:16/9}
@@ -122,8 +123,7 @@ dialog::backdrop{background:#060403e6}
 
 @media(max-width:1000px){
  .films{grid-template-columns:repeat(2,minmax(0,1fr))}
- .films li:nth-child(2){grid-column:auto}.films li:nth-child(1){grid-column:1/-1}
- .films li:nth-child(6){grid-column:1/-1}.films li:nth-child(2) b{font-size:18px}
+ .films li:nth-child(n){grid-column:auto}
 }
 @media(max-width:820px){
  .bar .wrap{min-height:64px;gap:20px}

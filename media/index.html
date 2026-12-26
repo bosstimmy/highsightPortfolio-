@@ -58,6 +58,7 @@
   <ul class="credits">
     <li><b>Ify's Kitchen, DStv</b>Ongoing production, including work with Indomie and Hisense</li>
     <li><b>Big Brother Naija</b>4th edition, and 2022 with Alo Media</li>
+    <li><b>OPay Nigeria</b>OPay at 8 series, 2026</li>
     <li><b>Mister Macaroni</b>Content shoots</li>
     <li><b>Timini TV</b>Content shoots</li>
     <li><b>Kudelia</b>Behind the scenes and strategy shots, associated with filmmaker Tunde Kilani</li>
@@ -110,12 +111,14 @@ const all=[...FILMS,...TALL];
 $('wide').innerHTML=FILMS.map((v,i)=>card(v,i)).join('');
 $('tall').innerHTML=TALL.map((v,i)=>card(v,i+FILMS.length)).join('');
 const play=(v,tall)=>{
-  const url=`https://drive.google.com/file/d/${v.id}/`, box=$('player');
+  const box=$('player'), site=v.yt?'YouTube':'Google Drive';
+  const page=v.yt?`https://www.youtube.com/watch?v=${v.yt}`:`https://drive.google.com/file/d/${v.id}/view`;
+  const frame=v.yt?`https://www.youtube-nocookie.com/embed/${v.yt}`:`https://drive.google.com/file/d/${v.id}/preview`;
   box.className='player'+(tall?' v':'');
   box.innerHTML=window.PREVIEW
-    ?`<img src="../img/${v.img}.webp" alt=""><p>On your site the video plays here. In this preview, use the Google Drive link below.</p>`
-    :`<iframe src="${url}preview" title="${v.title}" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
-  $('dt').textContent=v.title; $('dl').href=url+'view'; dlg.showModal();
+    ?`<img src="../img/${v.img}.webp" alt=""><p>On your site the video plays here. In this preview, use the ${site} link below.</p>`
+    :`<iframe src="${frame}" title="${v.title}" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+  $('dt').textContent=v.title; $('dl').href=page; $('dl').textContent=`Watch on ${site}`; dlg.showModal();
 };
 document.addEventListener('click',e=>{const b=e.target.closest('.vid'); if(b){const k=+b.dataset.k; play(all[k],k>=FILMS.length)}});
 $('feature').addEventListener('click',()=>play(FEATURE));
