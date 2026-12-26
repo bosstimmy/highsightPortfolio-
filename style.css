@@ -112,6 +112,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 
 /* player */
 dialog{width:min(1180px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:8px;background:#17110e;color:#fff;overflow:auto}
+dialog:has(.v){width:min(620px,calc(100vw - 24px))}
 dialog::backdrop{background:#060403e6}
 .player{position:relative;aspect-ratio:16/9;max-height:calc(100dvh - 130px);width:100%;background:#000}
 .player.v{aspect-ratio:auto;height:min(78dvh,900px)}
