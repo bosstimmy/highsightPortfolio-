@@ -58,10 +58,7 @@ a.shot:hover img{transform:scale(1.025)}
 .feature h3{font-size:clamp(28px,3vw,40px)}
 .feature .txt{display:grid;gap:16px;justify-items:start}
 .state{color:var(--black)!important;font-weight:600}
-.more{border-top:2px solid var(--black);margin-top:clamp(56px,7vw,88px);padding-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 48px}
-.more dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px}
 dt{font-weight:700}
-.more dd{color:var(--muted-l)}
 
 /* film band on home */
 .film{position:relative;display:grid;min-height:min(720px,86svh);align-items:end;padding-block:0;overflow:hidden}
@@ -133,7 +130,7 @@ dialog::backdrop{background:#060403e6}
  .hero .say{padding:92px 0 0;gap:20px}
  .hero h1{margin-right:0;font-size:clamp(64px,21.5vw,150px)}
  .hero .me{width:min(88vw,460px);justify-self:center;margin:4px 0 0}
- .feature,.about,.more,.split{grid-template-columns:minmax(0,1fr)}
+ .feature,.about,.split{grid-template-columns:minmax(0,1fr)}
  .three{grid-template-columns:minmax(0,1fr);gap:44px}
  .credits{columns:1}
  .film{min-height:0}
@@ -150,7 +147,6 @@ dialog::backdrop{background:#060403e6}
 }
 @media(max-width:560px){
  .films{grid-template-columns:minmax(0,1fr)}.films li{grid-column:1/-1!important}
- .more dl{grid-template-columns:minmax(0,1fr)}
  .facts div{grid-template-columns:minmax(0,1fr)}
  .btn{flex:1 1 auto}
 }
