@@ -150,11 +150,11 @@ dialog::backdrop{background:#060403e6}
  .credits{columns:1}
  .services{grid-template-columns:repeat(2,minmax(0,1fr))}.photos{columns:2;column-gap:12px}.photos li{margin-bottom:12px}
  .pill{border:0;padding:0;margin:0}.pill a{padding:9px 0}
- .media .bar .btn{padding:8px 16px}
+ .media .bar .btn{flex:none;padding:8px 16px}
  .stage h1{top:92px;font-size:24vw}
  .stage .me{width:min(92vw,520px);margin-top:44px}
  .stage::after{display:none}
- .stage .wrap{position:static;display:grid;gap:24px;padding-block:28px 48px;background:var(--black)}
+ .stage .wrap{position:relative;display:grid;gap:24px;padding-block:28px 48px;background:var(--black)}
  .stage .say{max-width:none}.stage .card{width:auto}
  .film{min-height:0}
  .film>img{position:static;height:auto;aspect-ratio:5/4;object-position:50% 40%}
@@ -171,4 +171,5 @@ dialog::backdrop{background:#060403e6}
  .media .brand{font-size:17px!important}.media .bar .wrap{gap:14px}.media .bar a{font-size:15px}
  .btn{flex:1 1 auto}
 }
+@media(max-width:440px){.media .bar .btn{display:none}.media .pill{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
