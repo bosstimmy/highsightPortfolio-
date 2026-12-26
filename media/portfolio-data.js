@@ -1,3 +1,9 @@
+/* PHOTOS: put the picture in media/photos/ and add a line. The Photography section shows them as soon as there is one.
+   e.g. {src:'photos/wedding-01.jpg', title:'Ceremony', category:'Weddings', alt:'What the picture shows'}
+   category: Portraits, Events, Editorial or Weddings */
+const PHOTOS = [
+];
+
 /* One line per video. To add or swap one:
    id     the long code in the Google Drive link (share it as "Anyone with the link")
    yt     use this instead of id for a YouTube video: the code after v= in its link

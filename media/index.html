@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://highsightstudio.me/img/share-media.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0d0907">
-<link rel="icon" href="../img/icon.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap">
@@ -21,25 +21,41 @@
 </head>
 <body class="media dark">
 <a class="skip" href="#films">Skip to the films</a>
-<header class="bar"><nav class="wrap" aria-label="Main">
+<header class="bar"><div class="wrap">
   <a class="brand" href="./">High Sight Studio</a>
-  <a class="opt" href="#films">Films</a>
-  <a class="opt" href="#credits">Credits</a>
-  <a class="opt" href="#photo">Photography</a>
-  <a href="../">Web projects</a>
-  <a href="#contact">Contact</a>
-</nav></header>
+  <nav class="pill" aria-label="Main">
+    <a class="opt" href="#films">Films</a>
+    <a class="opt" href="#services">Services</a>
+    <a class="opt" href="#photo">Photography</a>
+    <a href="../">Web projects</a>
+  </nav>
+  <a class="btn solid" href="#contact">Start a project</a>
+</div></header>
 
 <main>
-<section class="lead-film">
-  <img src="../img/falz.webp" width="1323" height="687" alt="Ify and Falz laughing at the counter in an episode of Ify's Kitchen" fetchpriority="high">
+<section class="stage">
+  <p class="hi">Hi, I am</p>
+  <h1 aria-label="Timilehin Oyewole">Timilehin</h1>
+  <img class="me" src="../img/timilehin.webp" width="900" height="1217" alt="Timilehin Oyewole, smiling with arms folded, in a navy hoodie" fetchpriority="high">
   <div class="wrap">
-    <h1>Timilehin Oyewole</h1>
-    <p class="lead">Filmmaker and photographer in Lagos. Since 2017 I've shot, directed and delivered work for television, consumer brands, music artists and online creators.</p>
-    <div class="row">
-      <button class="btn solid" type="button" id="feature">Play Ify's Kitchen with Falz (18:49)</button>
-      <a class="btn" href="https://www.youtube.com/watch?v=vyrE6rtLadg">Show reel on YouTube (1:44)</a>
+    <div class="say">
+      <p class="tag">Stories held in light and motion</p>
+      <p>I'm Timilehin Oyewole, a filmmaker and photographer in Lagos.</p>
+      <div class="row"><a class="btn solid" href="#films">View my work</a></div>
     </div>
+    <div class="card">
+      <b>Filming since 2017</b>
+      <p>Television, consumer brands, music artists and online creators.</p>
+      <a href="https://www.youtube.com/watch?v=vyrE6rtLadg">Show reel on YouTube (1:44)</a>
+    </div>
+  </div>
+</section>
+
+<section class="film">
+  <img src="../img/falz.webp" width="1323" height="687" alt="Ify and Falz laughing at the counter in an episode of Ify's Kitchen">
+  <div class="wrap">
+    <h2>Ify's Kitchen with Falz</h2>
+    <button class="btn solid" type="button" id="feature">Play the episode (18:49)</button>
   </div>
 </section>
 
@@ -48,7 +64,7 @@
   <ul class="films" id="wide"></ul>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap">
+<section class="flush"><div class="wrap">
   <div class="head"><h2>Made for phones</h2><p class="lead">Vertical interviews and event recaps for social media.</p></div>
   <ul class="tall" id="tall"></ul>
 </div></section>
@@ -62,6 +78,8 @@
     <li><b>Timini TV</b>Content shoots</li>
     <li><b>Kudelia</b>Behind the scenes and strategy shots, associated with filmmaker Tunde Kilani</li>
     <li><b>Sound City School Tour</b>Official photographer at Ahmadu Bello University</li>
+    <li><b>Valisimo Fashion School</b>Visual content</li>
+    <li><b>HIMAX Media</b>Media assistant on video production and editing</li>
     <li><b>Winnie Advert Masterclass</b></li>
     <li><b>Household of David Church</b></li>
     <li><b>Vikseen Media</b></li>
@@ -69,27 +87,36 @@
   </ul>
 </div></section>
 
-<section id="photo"><div class="wrap split">
-  <div>
+<section id="services"><div class="wrap">
+  <div class="head"><h2>From first frame to final grade</h2></div>
+  <ul class="services">
+    <li><h3>Photography</h3><p>Portraits, editorial, events and weddings, with a cinematic finish.</p></li>
+    <li><h3>Videography</h3><p>Full production, from planning and directing on set to delivery. Drone footage too.</p></li>
+    <li><h3>Video editing</h3><p>Short films, events and brand stories, cut in Premiere Pro and After Effects.</p></li>
+    <li><h3>Colour grading</h3><p>Mood, tone and a consistent look across a project, in DaVinci Resolve.</p></li>
+    <li><h3>Picture editing</h3><p>Retouching and finishing in Photoshop and Lightroom, for print and screen.</p></li>
+    <li><h3>Creative direction</h3><p>Concept and art direction that keep the shoot on the story you want told.</p></li>
+  </ul>
+</div></section>
+
+<section id="photo" class="flush"><div class="wrap">
+  <div class="head">
     <h2>Photography</h2>
     <p class="lead">Weddings, corporate events and fashion, shot and retouched in Photoshop and Lightroom.</p>
-    <a class="btn" href="https://www.instagram.com/highsight_studio">See photos on Instagram</a>
+    <div class="row"><a class="btn" href="https://www.instagram.com/highsight_studio">See photos on Instagram</a></div>
   </div>
-  <div>
-    <h2>On set and in the edit</h2>
-    <p class="lead">I plan the shots, light the set, direct people and get drone footage, then cut and grade in Premiere Pro, After Effects and DaVinci Resolve.</p>
-    <a class="btn" href="https://www.youtube.com/@highsightstudio">See more on YouTube</a>
-  </div>
+  <ul class="photos" id="photos" hidden></ul>
 </div></section>
 
 <section id="contact" class="navy"><div class="wrap contact">
-  <h2>Tell me what you're filming</h2>
-  <p class="lead">I'm in Lagos (GMT+1), and open to remote editing and to travel.</p>
+  <h2>Start a project</h2>
+  <p class="lead">Tell me about the shoot, the film or the story you want on camera. I'm in Lagos (GMT+1), and open to remote editing and to travel.</p>
   <a class="mail" href="mailto:info@highsightstudio.me">info@highsightstudio.me</a>
   <div class="row dark" style="background:none">
     <button class="btn solid" id="copy" type="button">Copy email address</button>
     <a class="btn" href="https://wa.me/2347038667100">WhatsApp +234 703 866 7100</a>
     <a class="btn" href="https://www.linkedin.com/in/timilehin-oyewole-577975169">LinkedIn</a>
+    <a class="btn" href="https://www.youtube.com/@highsightstudio">YouTube</a>
   </div>
 </div></section>
 </main>
@@ -101,7 +128,7 @@
   <div class="under"><strong id="dt"></strong><a id="dl">Watch on Google Drive</a><button class="btn" type="button" id="close">Close</button></div>
 </dialog>
 
-<script src="videos.js"></script>
+<script src="portfolio-data.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i), dlg=$('dlg');
@@ -117,9 +144,19 @@ const play=(v,tall)=>{
   box.innerHTML=window.PREVIEW
     ?`<img src="../img/${v.img}.webp" alt=""><p>On your site the video plays here. In this preview, use the ${site} link below.</p>`
     :`<iframe src="${frame}" title="${v.title}" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
-  $('dt').textContent=v.title; $('dl').href=page; $('dl').textContent=`Watch on ${site}`; dlg.showModal();
+  $('dt').textContent=v.title; $('dl').hidden=false; $('dl').href=page; $('dl').textContent=`Watch on ${site}`; dlg.showModal();
 };
 document.addEventListener('click',e=>{const b=e.target.closest('.vid'); if(b){const k=+b.dataset.k; play(all[k],k>=FILMS.length)}});
+const shot=p=>{
+  const box=$('player'), i=new Image(); box.className='player'+(p.tall?' v':'');
+  i.src=p.src; i.alt=p.alt||p.title; box.replaceChildren(i);
+  $('dt').textContent=[p.title,p.category].filter(Boolean).join(', '); $('dl').hidden=true; dlg.showModal();
+};
+if(PHOTOS.length){
+  $('photos').hidden=false;
+  $('photos').innerHTML=PHOTOS.map((p,i)=>`<li><button type="button" data-p="${i}" aria-label="Open ${p.title}"><img loading="lazy" src="${p.src}" alt="${p.alt||''}"></button></li>`).join('');
+  $('photos').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b)return; const g=b.firstChild; shot({...PHOTOS[+b.dataset.p],tall:g.naturalHeight>g.naturalWidth})});
+}
 $('feature').addEventListener('click',()=>play(FEATURE));
 $('close').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
