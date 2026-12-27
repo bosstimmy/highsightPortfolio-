@@ -80,7 +80,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 .media .bar{position:sticky;top:0;padding-bottom:16px;margin-bottom:-92px;background:linear-gradient(#0d0907f7 58%,#0d090700);pointer-events:none}
 .media .bar a{pointer-events:auto}
 .media .bar .btn{min-height:44px;padding:8px 20px;color:var(--black)}
-.brand{font:400 21px/1 Anton,Impact,sans-serif!important;text-transform:uppercase;letter-spacing:.04em}
+.brand{font:400 21px/1 Anton,Impact,sans-serif!important;letter-spacing:.03em}
 .pill{display:flex;gap:4px;padding:4px;border:1px solid #ffffff2e;border-radius:99px;margin-right:auto}
 .pill a{padding:9px 16px;border-radius:99px}
 .stage{position:relative;padding:104px 0 0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse 82% 66% at 50% 26%,#f97316eb 0%,#e85d1a9e 26%,#8c2e0a57 50%,#0000 74%),linear-gradient(180deg,#3a160a 0%,#1a0c07 42%,#0d0907 100%)}
