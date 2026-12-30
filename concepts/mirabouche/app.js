@@ -19,11 +19,12 @@ function hush(from, to, t, v) { if (!sounds) return; const A = ac(), n = A.curre
 const plop = () => note(300 + Math.random() * 120, .13, 'sine', .15, .45), tick = () => note(640, .05, 'triangle', .04, 1.2);
 let sayT; const say = s => { const e = $('#say'); e.textContent = s; e.classList.add('show'); clearTimeout(sayT); sayT = setTimeout(() => e.classList.remove('show'), 2600); };
 
+const BLANK = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'; // until the pictures are in
 /* options: every swatch is a close-up of the same cake */
-const pick = (key, list, cls = '') => `<div class="row ${cls}">${Object.keys(list).map(k => `<button class="swatch" data-set="${key}" data-v="${k}" aria-pressed="${S[key] === k}"><img src="${pics[key]?.[k] ?? ''}" alt="" width="64" height="64">${W.n[key]?.[k] ?? W.n[k]}</button>`).join('')}</div>`;
+const pick = (key, list, cls = '') => `<div class="row ${cls}">${Object.keys(list).map(k => `<button class="swatch" data-set="${key}" data-v="${k}" aria-pressed="${S[key] === k}"><img src="${pics[key]?.[k] ?? BLANK}" alt="" width="64" height="64">${W.n[key]?.[k] ?? W.n[k]}</button>`).join('')}</div>`;
 const set = (h, body, c = '') => `<div class="set ${c}"><h3>${h}</h3>${body}</div>`;
 const PANELS = {
-  size: () => `<div class="set"><div class="sizes">${[1, 2, 3].map(n => `<button data-set="n" data-v="${n}" aria-pressed="${S.n === n}"><span><img src="${pics.whole ?? ''}" alt="" style="width:${[62, 78, 94][n - 1]}%"></span>${W.sizes[n]}<small>${W.serves(SIZE[n].serves)}</small></button>`).join('')}</div></div>`,
+  size: () => `<div class="set"><div class="sizes">${[1, 2, 3].map(n => `<button data-set="n" data-v="${n}" aria-pressed="${S.n === n}"><span><img src="${pics.whole ?? BLANK}" alt="" style="width:${[62, 78, 94][n - 1]}%"></span>${W.sizes[n]}<small>${W.serves(SIZE[n].serves)}</small></button>`).join('')}</div></div>`,
   inside: () => set(W.sponge, pick('sponge', SPONGE)) + set(W.filling, pick('fill', FILL)),
   icing: () => set(W.cream, pick('cream', CREAM, 'three')) + set(W.glaze, pick('glaze', GLAZE, 'three')),
   toppings: () => `<div class="set">${pick('top', TOP, 'big')}</div>`,
