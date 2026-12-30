@@ -109,6 +109,6 @@ wide.onchange = () => { buttons(); fit(); }; addEventListener('resize', fit);
 draw();
 try {
   await Promise.race([Promise.all([document.fonts.load('600 80px Caveat', 'aé')]).catch(() => 0), new Promise(r => setTimeout(r, 3000))]);
-  C = await createStage($('#cake'), S, { land: plop }); fit(); pics = C.swatches(); pics.whole = C.picture({ box: [405, 120, 1181, 896], top: 'berries' }, 200); draw();
+  C = await createStage($('#cake'), S, { land: plop }).catch(async e => { console.warn(e.message); return (await import('./still.js')).createStill($('#cake'), S); }); fit(); pics = C.swatches(); pics.whole = C.picture({ box: [405, 120, 1181, 896], top: 'berries' }, 200); draw();
   document.body.classList.add('ready'); C.start(); window.mirabouche = { C, S, draw, light, slice, tab };
 } catch (e) { console.error(e); document.body.classList.add('nogl', 'ready'); }

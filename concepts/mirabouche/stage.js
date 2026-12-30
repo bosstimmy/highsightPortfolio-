@@ -3,7 +3,7 @@ import { SPONGE, FILL, CREAM, GLAZE, TOP, SIZE } from './menu.js';
 
 const FILES = ['stand', 'cake', 'cake-m', 'cut', 'cut-m', 'cut-g', 'candles', 'candles-d', 'card', 'card-d', 'glow'];
 export const FLAMES = [[900.7, 141], [955.2, 135], [990.5, 126], [1031, 177], [946.8, 106]];
-const CARD = [[1001.3, 997], [1189.8, 1008.6], [1184, 1142.3], [995.2, 1129.8]];
+export const CARD = [[1001.3, 997], [1189.8, 1008.6], [1184, 1142.3], [995.2, 1129.8]];
 const FRAG = `#version 300 es
 precision highp float;
 uniform sampler2D stand,cake,cakeM,topT,topM,cut,cutM,cutG,cand,candD,card,cardD,glow,ink;
@@ -115,7 +115,8 @@ void main(){
 const lin = (a, b, k) => a + (b - a) * k, out = k => 1 - (1 - k) ** 3, back = k => 1 + 2.2 * (k - 1) ** 3 + 1.2 * (k - 1) ** 2, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const still = matchMedia('(prefers-reduced-motion:reduce)');
 const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255);
-const glz = o => o.c ? [...hex(o.c), 1] : [0, 0, 0, 0], tint = o => o.t ?? [1, 1, 1];
+export const glz = o => o.c ? [...hex(o.c), 1] : [0, 0, 0, 0];
+export const tint = o => o.t ?? [1, 1, 1];
 
 export async function createStage(canvas, S, on) {
   const opts = { alpha: false, antialias: false, powerPreference: 'high-performance' };

@@ -1,6 +1,7 @@
 // The dining room: one fixed view, path-traced in separate lights. The page mixes them by the hour,
 // and every free table has its own lamp and candle. Source of the pictures: concepts/restaurant-room.
 import { VIEW } from './view.js';
+import { createFlat } from './flat.js';
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, t) => a + (b - a) * t, smooth = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
 const rng = seed => () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 const still = matchMedia('(prefers-reduced-motion:reduce)').matches, PIC = f => window.CONCEPT_IMG?.[f] ?? new URL(`img/${f}.webp`, import.meta.url).href;
@@ -34,15 +35,19 @@ void main() {
 }`;
 
 export async function createRoom(canvas, on) {
-  const slim = matchMedia('(max-width:899px)'), gl = canvas.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'high-performance' }); if (!gl) throw new Error('no webgl');
+  const slim = matchMedia('(max-width:899px)'), gl = canvas.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'high-performance' }), flat = gl ? null : createFlat(canvas), rest = still || !!flat, U = {}; let big;
+  if (gl) {
   const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(o)); return o; }, pr = gl.createProgram();
   gl.attachShader(pr, sh(gl.VERTEX_SHADER, 'attribute vec2 a; varying vec2 q; void main() { q = vec2(a.x * .5 + .5, .5 - a.y * .5); gl_Position = vec4(a, 0., 1.); }')); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, FRAG)); gl.linkProgram(pr); gl.useProgram(pr);
   gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW); gl.enableVertexAttribArray(0); gl.bindAttribLocation(pr, 0, 'a'); gl.vertexAttribPointer(gl.getAttribLocation(pr, 'a'), 2, gl.FLOAT, false, 0, 0);
-  const U = {}; for (const n of ['uSun', 'uSky', 'uRoom', 'uLamp', 'uShare', 'uLo', 'uHi', 'uFire', 'uS', 'uD', 'uR', 'uL', 'uE', 'uFlick', 'uAspect', 'uTime', 'uOn', 'uScale', 'uSoft']) U[n] = gl.getUniformLocation(pr, n);
-  const big = gl.getExtension('EXT_texture_filter_anisotropic'), load = src => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = PIC(src); }), sets = {};
+  for (const n of ['uSun', 'uSky', 'uRoom', 'uLamp', 'uShare', 'uLo', 'uHi', 'uFire', 'uS', 'uD', 'uR', 'uL', 'uE', 'uFlick', 'uAspect', 'uTime', 'uOn', 'uScale', 'uSoft']) U[n] = gl.getUniformLocation(pr, n);
+  big = gl.getExtension('EXT_texture_filter_anisotropic');
+  }
+  const load = src => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = PIC(src); }), sets = {};
   // each view is a set of five pictures, kept as textures once loaded
   async function view(name) {
     if (sets[name]) return sets[name]; const im = await Promise.all(['sun', 'sky', 'room', 'tables', 'share'].map(k => load(`${name}-${k}`)));
+    if (flat) return sets[name] = { t: flat.read(im), w: im[0].naturalWidth, h: im[0].naturalHeight, ...VIEW[name] };
     const t = im.map((i, k) => { const x = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, x); gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, gl.NONE); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, i); for (const [a, b] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, a, b); return x; });
     return sets[name] = { t, w: im[0].naturalWidth, h: im[0].naturalHeight, ...VIEW[name] };
   }
@@ -56,11 +61,12 @@ export async function createRoom(canvas, on) {
     const k = zoom - 1, W2 = w * zoom, H2 = h * zoom, px = x + aim[0] * w, py = y + aim[1] * h, top = s ? .27 * vh : py, tx = lerp(px, clamp(px, free.x + 90, vw - 110), clamp(k * 9)), ty = lerp(py, top, clamp(k * 5)); return { x: clamp(tx - aim[0] * W2, vw - W2, 0), y: s ? ty - aim[1] * H2 : clamp(ty - aim[1] * H2, vh - H2, 0), w: W2, h: H2 };
   }
   function step(dt) {
-    now += dt; const e = k => still ? 1 : 1 - Math.exp(-dt * k); hour = lerp(hour, hourT, e(4.5)); const L = lightAt(hour), t = TABLES.find(t => t.id === pick), z = t && !still ? (slim.matches ? 1.22 : V.anchor[t.id][0] < .4 ? 1.24 : 1.12) : 1; zoom = lerp(zoom, z, e(3.2)); if (t) { const q = V.anchor[t.id]; if (zoom < 1.01) { aim[0] = q[0]; aim[1] = q[1]; } else { aim[0] = lerp(aim[0], q[0], e(3.2)); aim[1] = lerp(aim[1], q[1], e(3.2)); } }
+    now += dt; const e = k => rest ? 1 : 1 - Math.exp(-dt * k); hour = lerp(hour, hourT, e(4.5)); const L = lightAt(hour), t = TABLES.find(t => t.id === pick), z = t && !rest ? (slim.matches ? 1.22 : V.anchor[t.id][0] < .4 ? 1.24 : 1.12) : 1; zoom = lerp(zoom, z, e(3.2)); if (t) { const q = V.anchor[t.id]; if (zoom < 1.01) { aim[0] = q[0]; aim[1] = q[1]; } else { aim[0] = lerp(aim[0], q[0], e(3.2)); aim[1] = lerp(aim[1], q[1], e(3.2)); } }
     TABLES.forEach((t, i) => { const mine = pick === t.id || own === t.id, go = mine ? 1.5 : lit(t) ? (pick || own ? .6 : 1) : .035; lamps[i] = lerp(lamps[i], go, e(go > lamps[i] ? 4 + i * .35 : 7)); });
     flick = lerp(flick, .5 * Math.sin(now * 11) * Math.sin(now * 3.7) + .5 * Math.sin(now * 23 + 1) * Math.sin(now * 1.9), e(20)); const f = frame();
+    if (flat) { if (flat.paint(V, L, lamps, f, vw, vh, slim.matches)) { on.sky(hour); on.place(id => [f.x + V.anchor[id][0] * f.w, f.y + V.anchor[id][1] * f.h]); } return; }
     gl.viewport(0, 0, canvas.width, canvas.height); V.t.forEach((x, i) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, x); }); ['uSun', 'uSky', 'uRoom', 'uLamp', 'uShare'].forEach((n, i) => gl.uniform1i(U[n], i));
-    gl.uniform2f(U.uLo, -f.x / f.w, -f.y / f.h); gl.uniform2f(U.uHi, (vw - f.x) / f.w, (vh - f.y) / f.h); gl.uniform2f(U.uFire, ...V.fire); gl.uniform3f(U.uS, ...L.sun); gl.uniform3f(U.uD, ...L.sky); gl.uniform1f(U.uR, L.room); gl.uniform1f(U.uL, L.lamp); gl.uniform1f(U.uE, L.ev); gl.uniform1f(U.uFlick, still ? 0 : flick * .26); gl.uniform1f(U.uAspect, V.w / V.h); gl.uniform1f(U.uTime, still ? 0 : now % 7); gl.uniform1fv(U.uOn, lamps.map((l, i) => l * (still ? 1 : 1 + .025 * Math.sin(now * 7 + i * 2.1) * Math.sin(now * 2.3 + i)))); gl.uniform1fv(U.uScale, V.scale); gl.uniform1f(U.uSoft, slim.matches ? .13 : 0);
+    gl.uniform2f(U.uLo, -f.x / f.w, -f.y / f.h); gl.uniform2f(U.uHi, (vw - f.x) / f.w, (vh - f.y) / f.h); gl.uniform2f(U.uFire, ...V.fire); gl.uniform3f(U.uS, ...L.sun); gl.uniform3f(U.uD, ...L.sky); gl.uniform1f(U.uR, L.room); gl.uniform1f(U.uL, L.lamp); gl.uniform1f(U.uE, L.ev); gl.uniform1f(U.uFlick, rest ? 0 : flick * .26); gl.uniform1f(U.uAspect, V.w / V.h); gl.uniform1f(U.uTime, rest ? 0 : now % 7); gl.uniform1fv(U.uOn, lamps.map((l, i) => l * (rest ? 1 : 1 + .025 * Math.sin(now * 7 + i * 2.1) * Math.sin(now * 2.3 + i)))); gl.uniform1fv(U.uScale, V.scale); gl.uniform1f(U.uSoft, slim.matches ? .13 : 0);
     gl.drawArrays(gl.TRIANGLES, 0, 3); on.sky(hour); on.place(id => [f.x + V.anchor[id][0] * f.w, f.y + V.anchor[id][1] * f.h]);
   }
   function resize() { vw = canvas.clientWidth; vh = canvas.clientHeight; const r = Math.min(devicePixelRatio || 1, 2); if (vw) { canvas.width = Math.round(vw * r); canvas.height = Math.round(vh * r); if (V) step(0); } }
