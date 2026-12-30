@@ -5,6 +5,7 @@ export function createFlat(canvas) {
   const TONE = new Uint8ClampedArray(4096); for (let i = 0; i < 4096; i++) { const c = i / 512; TONE[i] = 255 * Math.pow(Math.min(1, c * (2.51 * c + .03) / (c * (2.43 * c + .59) + .14)), 1 / 2.2) + .5; }
   const lut = k => { const t = new Float32Array(256); for (let i = 0; i < 256; i++) t[i] = (i / 255) ** 3 * k * 512; return t; };
   return {
+    wiped() { last = ''; }, // setting the canvas size clears it, so the next paint must not be skipped
     // sun, daylight, room and table lamps, then each table's own share of the lamps
     read(im) {
       const w = Math.min(1120, im[0].naturalWidth), h = Math.round(w * im[0].naturalHeight / im[0].naturalWidth), S = im[4], sw = S.naturalWidth / 5, sh = S.naturalHeight / 2;

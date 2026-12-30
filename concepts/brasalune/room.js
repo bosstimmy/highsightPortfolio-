@@ -69,7 +69,7 @@ export async function createRoom(canvas, on) {
     gl.uniform2f(U.uLo, -f.x / f.w, -f.y / f.h); gl.uniform2f(U.uHi, (vw - f.x) / f.w, (vh - f.y) / f.h); gl.uniform2f(U.uFire, ...V.fire); gl.uniform3f(U.uS, ...L.sun); gl.uniform3f(U.uD, ...L.sky); gl.uniform1f(U.uR, L.room); gl.uniform1f(U.uL, L.lamp); gl.uniform1f(U.uE, L.ev); gl.uniform1f(U.uFlick, rest ? 0 : flick * .26); gl.uniform1f(U.uAspect, V.w / V.h); gl.uniform1f(U.uTime, rest ? 0 : now % 7); gl.uniform1fv(U.uOn, lamps.map((l, i) => l * (rest ? 1 : 1 + .025 * Math.sin(now * 7 + i * 2.1) * Math.sin(now * 2.3 + i)))); gl.uniform1fv(U.uScale, V.scale); gl.uniform1f(U.uSoft, slim.matches ? .13 : 0);
     gl.drawArrays(gl.TRIANGLES, 0, 3); on.sky(hour); on.place(id => [f.x + V.anchor[id][0] * f.w, f.y + V.anchor[id][1] * f.h]);
   }
-  function resize() { vw = canvas.clientWidth; vh = canvas.clientHeight; const r = Math.min(devicePixelRatio || 1, 2); if (vw) { canvas.width = Math.round(vw * r); canvas.height = Math.round(vh * r); if (V) step(0); } }
+  function resize() { vw = canvas.clientWidth; vh = canvas.clientHeight; const r = Math.min(devicePixelRatio || 1, 2); if (vw) { canvas.width = Math.round(vw * r); canvas.height = Math.round(vh * r); flat?.wiped?.(); if (V) step(0); } }
   const tick = ms => { requestAnimationFrame(tick); const dt = Math.min(.05, (ms - last) / 1000 || 0); if (dt < .012) return; last = ms; if (seen && V) step(dt); };
   new IntersectionObserver(e => { seen = e.at(-1).isIntersecting; }).observe(canvas); canvas.addEventListener('click', () => on.empty());
   return {
