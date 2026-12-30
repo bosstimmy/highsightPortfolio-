@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://highsightstudio.me/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://highsightstudio.me/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://highsightstudio.me/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://highsightstudio.me/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://highsightstudio.me/"/>
+  </url>
+  <url>
+    <loc>https://highsightstudio.me/fr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://highsightstudio.me/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://highsightstudio.me/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://highsightstudio.me/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://highsightstudio.me/"/>
+  </url>
+  <url>
+    <loc>https://highsightstudio.me/pt/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://highsightstudio.me/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://highsightstudio.me/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://highsightstudio.me/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://highsightstudio.me/"/>
+  </url>
+  <url>
+    <loc>https://highsightstudio.me/media/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://highsightstudio.me/media/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://highsightstudio.me/fr/media/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://highsightstudio.me/pt/media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://highsightstudio.me/media/"/>
+  </url>
+  <url>
+    <loc>https://highsightstudio.me/fr/media/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://highsightstudio.me/media/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://highsightstudio.me/fr/media/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://highsightstudio.me/pt/media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://highsightstudio.me/media/"/>
+  </url>
+  <url>
+    <loc>https://highsightstudio.me/pt/media/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://highsightstudio.me/media/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://highsightstudio.me/fr/media/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://highsightstudio.me/pt/media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://highsightstudio.me/media/"/>
+  </url>
+</urlset>
