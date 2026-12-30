@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brasalune table booking</title>
+<meta name="description" content="A concept restaurant website by Highsight Studio. Set the hour, pick a table in a room that turns from day to night, and read the menu in three languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b0d12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Chonburi&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#book"><svg viewBox="0 0 32 32"><path d="M22 4.5A12.5 12.5 0 1 0 27.5 20 10 10 0 0 1 22 4.5z"/><path class="em" d="M13 25c-3.5-1-4.5-4-3-6.5 1.200-2 3.200-2.600 3-5.5 3 1.5 4.800 4.200 4.300 7.300-.4 2.700-2 4.200-4.300 4.700z"/></svg>Brasalune</a>
+  <nav><a href="#book" data-t="book">Book</a><a href="#menu" data-t="menu">Menu</a></nav>
+  <div class="langs" role="group"></div>
+</header>
+
+<section id="book">
+  <canvas id="room" role="img"></canvas>
+  <div id="pins"></div>
+  <div id="intro"><h1 data-t="head">Pick a table. Set the hour.</h1><p data-t="lead">Where the lamp is on, the table is free. Move the sun and watch the evening come in.</p><a href="#about" data-t="concept">Concept by Highsight Studio</a></div>
+  <div id="card"></div>
+  <div id="dial"><svg viewBox="0 0 600 132" aria-hidden="true"><path id="arc"/><path id="gone"/><g id="ticks"></g><g id="orb"><circle class="glow" r="34"/><circle class="sun" r="17"/><path class="moon" d="M6-15.5A16.5 16.5 0 1 0 15.5 6 13 13 0 0 1 6-15.5z"/></g></svg><output id="now">19:30</output><input id="hour" type="range" min="18" max="22.5" step="0.5" value="19.5"></div>
+  <div id="load"><p data-t="loading">Lighting the coals</p><i></i></div>
+</section>
+
+<section id="menu">
+  <div class="serve"><div id="plate"></div></div>
+  <div class="list">
+    <div class="mh"><h2 data-t="mHead"></h2><p data-t="mLead"></p><div class="langs" role="group"></div><div id="filters" role="group"></div></div>
+    <div id="dishes"></div>
+  </div>
+  <footer id="about"><p data-t="foot"></p><p><b data-t="concept">Concept by Highsight Studio</b> <span data-t="about"></span> <span data-t="demo"></span></p><p class="cr"><span data-t="credit"></span> Vino Li, Margaret Jaszowska, Stefan Schauberger, moreau tokyo, Patrick Browne, Magdalena Raczka, micheile henderson, Isac Ciobota.</p></footer>
+</section>
+<script type="module" src="app.js"></script>
+</body>
+</html>

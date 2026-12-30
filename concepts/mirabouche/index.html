@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mirabouche cake designer</title>
+<meta name="description" content="A concept bakery website by Highsight Studio. Dress a cake, cut a slice, light the candles, and choose a collection time.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#dcb0a8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Caveat:wght@600&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 class="sr">Mirabouche</h1>
+<canvas id="cake" role="img" tabindex="-1"></canvas>
+<div id="load"><b>Mirabouche</b><p data-t="loading">Warming the oven</p><i></i></div>
+
+<header>
+  <p data-t="tag">Cakes you design, baked by hand</p>
+  <button id="concept" class="pill" data-t="concept">Concept by Highsight Studio</button>
+  <nav id="langs" aria-label="Language"></nav>
+  <button id="sound" class="round" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path class="on" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="off" d="m16 9.500 5 5m0-5-5 5"/></svg></button>
+</header>
+
+<div id="acts">
+  <button id="surprise" class="sugar"><svg viewBox="0 0 24 24"><path d="M12 3.500 14 9l5.500 2-5.500 2-2 5.500L10 13l-5.500-2L10 9z" fill="currentColor"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/></svg><span data-t="surprise">Surprise me</span></button>
+  <button id="cut" class="sugar" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 15.500 14.500 7c3 .4 5.600 2.500 6.500 5.500zM3 15.500V19h18v-6.500M3 15.500l18-3"/></svg><span data-t="cut">Cut a slice</span></button>
+  <button id="flame" class="sugar"><svg viewBox="0 0 24 24"><path d="M12 3c.6 4 5 6 5 11a5 5 0 0 1-10 0c0-2.500 1.500-3.500 2-5.500 1.500.7 2 1.700 2 2.700C12.500 9.500 12.700 6 12 3z" fill="currentColor"/></svg><span data-t="light">Light them</span></button>
+</div>
+
+<main id="card"><div class="paper">
+  <div class="view" id="make">
+    <div id="tabs" role="tablist"></div>
+    <div id="opts"></div>
+    <footer><p><small id="serves"></small><output id="price"></output></p><button id="go" class="go" data-t="pick">Choose collection time</button></footer>
+  </div>
+  <form class="view" id="book" hidden novalidate></form>
+  <section class="view" id="done" hidden tabindex="-1"></section>
+</div></main>
+
+<p id="say" role="status"></p>
+<dialog id="about"><h2 data-t="aboutT">About this concept</h2><p data-t="about"></p><p data-t="demo"></p><button class="go" data-t="ok">Back to the cake</button></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
