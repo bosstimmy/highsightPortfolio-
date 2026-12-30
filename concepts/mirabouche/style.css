@@ -95,6 +95,7 @@ dialog[open]{display:grid;gap:14px}dialog::backdrop{background:#43121f66}dialog 
   header{right:452px}header>p{margin-right:auto}
   #acts{right:452px}
   #tabs{margin:0 -10px 4px}#tabs button{padding:0 8px;font-size:14.5px}#make footer{padding-top:18px}
+  :lang(pt) #tabs button,:lang(fr) #tabs button{padding:0 4px;font-size:13.5px}:lang(pt) #make .swatch,:lang(fr) #make .swatch{font-size:12px;letter-spacing:-.02em}:lang(pt) #make .big .swatch,:lang(fr) #make .big .swatch{font-size:15px;letter-spacing:0}
 }
 @media not all and (min-width:900px) and (min-height:560px){
   #card{left:0;right:0;bottom:0;height:clamp(350px,48%,412px)}
